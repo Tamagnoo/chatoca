@@ -6,7 +6,7 @@
 
 **Chatoca** é uma alternativa **gratuita** para deixar a sua live do TikTok mais viva: ele lê o chat em voz alta, mostra alertas e overlays bonitos e transforma presentes, seguidores, curtidas e doações do LivePix em acontecimentos dentro do Minecraft.
 
-Criado por **Eduardo Tamagno** ([@tamagno_](https://www.tiktok.com/@tamagno_) no TikTok).
+Criado por **[@tamagno_](https://www.tiktok.com/@tamagno_)**.
 
 ### 🎙️ Leitor de chat
 - Lê os comentários em voz alta, com vozes grátis (Edge, Piper e Kokoro) e vozes realistas na placa de vídeo (Chatterbox).
