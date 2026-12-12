@@ -2,7 +2,7 @@
 
 <h1 align="center">Chatoca</h1>
 
-<p align="center"><a href="https://github.com/eduardobtamagno-max/chatoca/releases/latest"><b>⬇️ Baixar o Chatoca.exe</b></a></p>
+<p align="center"><a href="https://github.com/Tamagnoo/chatoca/releases/latest"><b>⬇️ Baixar o Chatoca.exe</b></a></p>
 
 **Chatoca** é uma alternativa **gratuita** para deixar a sua live do TikTok mais viva: ele lê o chat em voz alta, mostra alertas e overlays bonitos e transforma presentes, seguidores, curtidas e doações do LivePix em acontecimentos dentro do Minecraft.
 
@@ -31,4 +31,4 @@ Criado por **Eduardo Tamagno** ([@tamagno_](https://www.tiktok.com/@tamagno_) no
 
 ---
 
-**Como usar:** baixe o **Chatoca.exe** em **[Releases](https://github.com/eduardobtamagno-max/chatoca/releases/latest)** e coloque numa pasta só dele. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e depois em **Executar assim mesmo**.
+**Como usar:** baixe o **Chatoca.exe** em **[Releases](https://github.com/Tamagnoo/chatoca/releases/latest)** e coloque numa pasta só dele. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e depois em **Executar assim mesmo**.
